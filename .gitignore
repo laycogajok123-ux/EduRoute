@@ -1,0 +1,43 @@
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
+.env.backup
+.env.production
+
+# PHP tools / caches
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+/auth.json
+
+# IDEs / editors
+/.idea
+/.vscode
+/.zed
+/.fleet
+/.nova
+
+# Node / build folders
+/node_modules
+/public/build
+/public/hot
+/public/storage
+
+# Laravel storage
+/storage/*.key
+/storage/pail
+
+# Vendor folder
+/vendor
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Windows thumbnail cache
+Thumbs.db
